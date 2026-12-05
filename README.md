@@ -163,9 +163,13 @@ Spend at least 30 minutes every day improving your programming skills.</p>
 
 
 10.Compare the outputs of basic, intermediate, and advanced prompts.
+
 # 3.COMPARISON OF PROMPT DESIGNS
+
 <img width="872" height="387" alt="image" src="https://github.com/user-attachments/assets/2aec717c-bba3-47eb-b72c-23f0f577a738" />
+
 # 4. SAMPLE USER INTERACTION
+
 <h4>Interaction 1: Adding a Task</h4>
 <h4>User Prompt:</h4>
 <p>Add a task to complete my Python assignment by 6 PM today.</p>
